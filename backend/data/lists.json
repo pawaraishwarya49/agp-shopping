@@ -1,0 +1,12 @@
+[
+  {
+    "id": "list-1",
+    "name": "Weekly Groceries",
+    "createdAt": "2026-06-29T06:49:47.008Z"
+  },
+  {
+    "id": "list-2",
+    "name": "Weekend Party Vibes",
+    "createdAt": "2026-06-30T06:49:47.009Z"
+  }
+]
